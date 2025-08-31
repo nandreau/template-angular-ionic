@@ -1,0 +1,86 @@
+<ion-content [fullscreen]="true">
+  <div class="login-background">
+    <div class="login-form register-form">
+      <div class="login-header flex">
+        <ion-img
+          class="w-5rem h-5rem mr-2"
+          src="assets/logo.png"
+          alt="logo"
+        ></ion-img>
+        <h1 class="login-title">Angular Template</h1>
+      </div>
+
+      <h2 class="login-subtitle mb-5">Créer un compte</h2>
+
+      <form (ngSubmit)="onSubmit()">
+        <div class="login-form-group">
+          <input
+            type="text"
+            pInputText
+            placeholder="Prénom"
+            [(ngModel)]="firstname"
+            name="firstname"
+          />
+        </div>
+        <div class="login-form-group">
+          <input
+            type="text"
+            pInputText
+            placeholder="Nom"
+            [(ngModel)]="name"
+            name="name"
+          />
+        </div>
+        <div class="login-form-group">
+          <input
+            type="text"
+            pInputText
+            placeholder="Métier"
+            [(ngModel)]="job"
+            name="job"
+          />
+        </div>
+        <div class="login-form-group">
+          <input
+            type="email"
+            pInputText
+            placeholder="Adresse mail"
+            [(ngModel)]="email"
+            name="email"
+            autocomplete="email"
+          />
+        </div>
+        <div class="login-form-group">
+          <input
+            type="password"
+            pInputText
+            placeholder="Mot de passe"
+            [(ngModel)]="password"
+            name="password"
+            autocomplete="new-password"
+          />
+        </div>
+        <div class="login-form-group">
+          <input
+            type="password"
+            pInputText
+            placeholder="Confirmer le mot de passe"
+            [(ngModel)]="confirmPassword"
+            name="confirmPassword"
+            autocomplete="new-password"
+          />
+        </div>
+        <ion-button class="mt-5" mode="ios" expand="block" type="submit"
+          >S’inscrire</ion-button
+        >
+      </form>
+
+      <div class="text-center text-md text-gray-600 mt-6">
+        Vous avez déjà un compte ?
+        <a routerLink="/login" class="text-blue-600 hover:underline"
+          >Se connecter</a
+        >
+      </div>
+    </div>
+  </div>
+</ion-content>
